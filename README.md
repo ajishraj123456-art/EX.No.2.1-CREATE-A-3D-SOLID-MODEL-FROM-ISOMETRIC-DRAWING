@@ -26,7 +26,9 @@ Step 1: Opening the Modelling Software
 5. Save the project with a suitable file name. 
 6. Change the workspace to the Design environment. 
 7. Select the Solid modelling workspace for creating the 3D object.
+
 Step 2: Studying the Isometric Drawing 
+
 1. Observe the given isometric drawing carefully. 
 2. Identify the overall length, breadth and height of the object. 
 3. Note the dimensions of all individual portions of the model. 
@@ -34,10 +36,12 @@ Step 2: Studying the Isometric Drawing
 5. Observe the position of holes, slots, steps and projections. 
 6. Understand the arrangement of different features before starting the modelling 
 process. 
+
 7. Plan the sequence of operations required to create the final solid model.
    <img width="400" height="727" alt="Screenshot 2026-11-29 225158" src="https://github.com/user-attachments/assets/d0f61fa5-23c0-402e-a9c8-65ba175c2ffb" />
 
 Step 3: Creating the Base Sketch 
+
 1. Select the Create Sketch option from the toolbar. 
 2. Choose the appropriate reference plane, usually the XY plane. 
 3. Select the Rectangle command from the Sketch toolbar. 
@@ -46,7 +50,10 @@ Step 3: Creating the Base Sketch
 6. Apply the required horizontal and vertical constraints. 
 7. Check the sketch carefully to ensure that the base profile is accurate. 
 8. Click on Finish Sketch to complete the 2D profile.
+  
+
 Step 4: Creating the 3D Base Using Extrude 
+
 1. Select the Extrude command from the Create menu. 
 2. Select the closed 2D base profile. 
 3. Enter the required height or thickness according to the given drawing. 
@@ -54,6 +61,7 @@ Step 4: Creating the 3D Base Using Extrude
 5. Choose the New Body operation to create a separate solid body. 
 6. Click OK to complete the extrusion. 
 7. Observe the resulting 3D base structure in the modelling workspace. 
+
 Step 5: Adding Additional Features
 <img width="627" height="730" alt="Screenshot 2026-11-29 222930" src="https://github.com/user-attachments/assets/1d608f0a-9678-4258-a243-8733833b2818" />
 
