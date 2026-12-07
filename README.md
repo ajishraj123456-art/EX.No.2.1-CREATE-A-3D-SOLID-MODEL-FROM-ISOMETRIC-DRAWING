@@ -96,7 +96,9 @@ Step 7: Applying Fillet and Chamfer
 6. Select the required edges and enter the specified chamfer dimensions. 
 7. Confirm the operation and check the appearance of the model. 
 8. Ensure that all rounded and inclined edges match the given isometric drawing.
+
 Step 8: Modifying and Completing the Model 
+
 1. Observe the complete 3D solid model from different viewing angles. 
 2. Use the Orbit command to rotate the model. 
 3. Use the Pan and Zoom commands to inspect different portions. 
